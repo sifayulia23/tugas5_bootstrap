@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyFest - Festival Balon Udara Internasional</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fas fa-hot-tub me-2"></i>SkyFest</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#schedule">Jadwal</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pricing">Harga</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <a href="#pricing" class="btn btn-gold">Daftar Sekarang</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7 hero-content">
+                    <h1 class="fade-in">
+                        Festival Balon Udara
+                        <span>Internasional 2026</span>
+                    </h1>
+                    <p class="fade-in">
+                        Rasakan keindahan melayang di antara awan dengan ratusan balon udara warna-warni. 
+                        Pengalaman tak terlupakan yang akan membawa Anda ke langit biru Indonesia.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 fade-in">
+                        <a href="#pricing" class="btn btn-gold btn-lg">Pesan Tiket</a>
+                        <a href="#about" class="btn btn-outline-light btn-lg">Pelajari Lebih</a>
+                    </div>
+                    <div class="mt-5 fade-in">
+                        <div class="d-flex align-items-center gap-4">
+                            <div>
+                                <h4 class="mb-0">15-18 Agustus 2026</h4>
+                                <small class="text-white-50">Dieng Plateau, Jawa Tengah</small>
+                            </div>
+                            <div class="vr bg-white opacity-25" style="height: 40px;"></div>
+                            <div>
+                                <h4 class="mb-0">100+ Balon</h4>
+                                <small class="text-white-50">Dari 20 Negara</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Floating Balloons -->
+        <img src="https://cdn-icons-png.flaticon.com/512/947/947694.png" class="floating-balloon balloon-1" alt="balon">
+        <img src="https://cdn-icons-png.flaticon.com/512/947/947694.png" class="floating-balloon balloon-2" alt="balon" style="filter: hue-rotate(45deg);">
+        <img src="https://cdn-icons-png.flaticon.com/512/947/947694.png" class="floating-balloon balloon-3" alt="balon" style="filter: hue-rotate(90deg);">
+        
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down fa-2x"></i>
+        </div>
+    </section>
+
+    <!-- Counter Section -->
+    <section class="counter-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-6 col-md-3">
+                    <div class="counter-box">
+                        <div class="counter-number" data-target="150">0</div>
+                        <div class="counter-label">Balon Udara</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="counter-box">
+                        <div class="counter-number" data-target="25">0</div>
+                        <div class="counter-label">Negara Peserta</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="counter-box">
+                        <div class="counter-number" data-target="50000">0</div>
+                        <div class="counter-label">Pengunjung</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="counter-box">
+                        <div class="counter-number" data-target="4">0</div>
+                        <div class="counter-label">Hari Festival</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Tentang SkyFest</h2>
+                <p>Festival balon udara terbesar di Indonesia yang menghadirkan pengalaman magis di ketinggian</p>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0 fade-in">
+                    <div class="about-img">
+                        <img src="foto k 5.jpg" alt="Festival Balon Udara">
+                    </div>
+                </div>
+                <div class="col-lg-6 fade-in">
+                    <div class="about-content">
+                        <h3>Pengalaman Terbang yang Tak Terlupakan</h3>
+                        <p>
+                            SkyFest adalah festival balon udara internasional tahunan yang diadakan di Dieng Plateau, 
+                            Jawa Tengah. Dengan latar belakang pegunungan yang menakjubkan dan udara yang sejuk, 
+                            festival ini menawarkan pengalaman terbang yang aman dan memukau.
+                        </p>
+                        <p>
+                            Setiap tahun, ratusan balon udara dari berbagai negara berkumpul untuk menghiasi langit 
+                            Indonesia dengan warna-warni spektakuler. Nikmati pemandangan matahari terbit yang 
+                            menakjubkan dari ketinggian 1.000 meter.
+                        </p>
+                        
+                        <div class="feature-box">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h5>Keamanan Terjamin</h5>
+                                <p>Pilot berlisensi internasional dengan standar keselamatan tertinggi</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-box">
+                            <div class="feature-icon">
+                                <i class="fas fa-camera"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h5>Pemandangan Epik</h5>
+                                <p>Foto dan video dari sudut pandang yang tak tertandingi di langit</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-box">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h5>Komunitas Global</h5>
+                                <p>Bertemu dengan penggemar balon udara dari seluruh dunia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="schedule-section section-padding">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Jadwal Acara</h2>
+                <p>4 hari penuh kegiatan menarik dan momen tak terlupakan</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-time">Hari 1 - 15 Agustus 2026</div>
+                        <h4>Opening Ceremony & Night Glow</h4>
+                        <p>Upacara pembukaan spektakuler dengan pertunjukan balon udara bercahaya di malam hari, 
+                        disertai konser musik dan kembang api.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-time">Hari 2 - 16 Agustus 2026</div>
+                        <h4>Mass Ascension & Competition</h4>
+                        <p>Ratusan balon udara terbang bersamaan saat matahari terbit. Kompetisi ketepatan 
+                        mendarat antar pilot dari berbagai negara.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-time">Hari 3 - 17 Agustus 2026</div>
+                        <h4>Special Shape Rodeo</h4>
+                        <p>Pameran balon udara dengan bentuk unik - dari hewan, karakter, hingga objek kreatif. 
+                        Sesi foto eksklusif dengan balon-balon istimewa.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-time">Hari 4 - 18 Agustus 2026</div>
+                        <h4>Grand Finale & Closing</h4>
+                        <p>Terbang pamungkas dengan semua balon di langit. Penghargaan untuk pilot terbaik 
+                        dan pesta penutupan yang meriah.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section-padding">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Galeri Moment</h2>
+                <p>Kilasan indah dari festival-festival sebelumnya</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 col-sm-6 fade-in">
+                    <div class="gallery-item">
+                        <img src="foto k 7.jpg" alt="Balon Udara">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 fade-in">
+                    <div class="gallery-item">
+                        <img src="foto k 6.jpg" alt="Festival">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 fade-in">
+                    <div class="gallery-item">
+                        <img src="foto k 4.jpg" alt="Penerbangan">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 fade-in">
+                    <div class="gallery-item">
+                        <img src="foto k 3.jpg" alt="Sunrise">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 fade-in">
+                    <div class="gallery-item">
+                        <img src="foto k 2.jpg" alt="Night Glow">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 fade-in">
+                    <div class="gallery-item">
+                        <img src="foto k 1.jpg" alt="Pemandangan">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section section-padding">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Paket Tiket</h2>
+                <p>Pilih pengalaman terbang yang sesuai dengan keinginan Anda</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="pricing-card">
+                        <div class="pricing-icon">
+                            <i class="fas fa-ticket-alt"></i>
+                        </div>
+                        <h3>Ground Experience</h3>
+                        <div class="price">Rp 150K <span>/orang</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Akses area festival</li>
+                            <li><i class="fas fa-check"></i> Photo spot balon</li>
+                            <li><i class="fas fa-check"></i> Konser musik</li>
+                            <li><i class="fas fa-check"></i> Food & beverage area</li>
+                            <li><i class="fas fa-check"></i> Souvenir kit</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline-dark w-100 rounded-pill">Pilih Paket</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="pricing-card featured">
+                        <div class="pricing-badge">POPULER</div>
+                        <div class="pricing-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h3>Sky Adventure</h3>
+                        <div class="price">Rp 2.5jt <span>/orang</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Terbang 60 menit</li>
+                            <li><i class="fas fa-check"></i> Pilot profesional</li>
+                            <li><i class="fas fa-check"></i> Sertifikat penerbangan</li>
+                            <li><i class="fas fa-check"></i> Foto & video drone</li>
+                            <li><i class="fas fa-check"></i> Sarapan champagne</li>
+                            <li><i class="fas fa-check"></i> Akses VIP area</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-gold w-100 rounded-pill">Pilih Paket</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="pricing-card">
+                        <div class="pricing-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3>VIP Experience</h3>
+                        <div class="price">Rp 5jt <span>/orang</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Terbang private 90 menit</li>
+                            <li><i class="fas fa-check"></i> Balon eksklusif</li>
+                            <li><i class="fas fa-check"></i> Gourmet dining</li>
+                            <li><i class="fas fa-check"></i> Hotel transfer</li>
+                            <li><i class="fas fa-check"></i> Merchandise eksklusif</li>
+                            <li><i class="fas fa-check"></i> Meet & greet pilot</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline-dark w-100 rounded-pill">Pilih Paket</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonial-section section-padding">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2 style="color: white;">Testimoni Peserta</h2>
+                <p style="color: rgba(255,255,255,0.7);">Apa kata mereka yang sudah merasakan pengalaman terbang</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 fade-in">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Pengalaman terindah dalam hidup saya! Melihat matahari terbit dari ketinggian 
+                            dengan ratusan balon di sekitar benar-benar magis."
+                        </p>
+                        <img src="ft or 1.jpg" alt="Sarah" class="testimonial-img">
+                        <div class="testimonial-author">Kim Douyin</div>
+                        <div class="testimonial-role">South ,Korea</div>
+                    </div>
+                </div>
+                <div class="col-md-4 fade-in">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Pilot sangat profesional dan ramah. Pemandangan Dieng dari atas luar biasa indah. 
+                            Saya pasti akan kembali tahun depan!"
+                        </p>
+                        <img src="ft or 2.jpg" alt="Budi" class="testimonial-img">
+                        <div class="testimonial-author">Atum Latim</div>
+                        <div class="testimonial-role">Rio De janeiro, Brazil</div>
+                    </div>
+                </div>
+                <div class="col-md-4 fade-in">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Night Glow show adalah yang terbaik! Balon-balon bercahaya di malam hari 
+                            menciptakan atmosfer yang sangat romantis dan memukau."
+                        </p>
+                        <img src="ft or 3.jpg" alt="Maria" class="testimonial-img">
+                        <div class="testimonial-author">Sizui chan</div>
+                        <div class="testimonial-role">Tokyo, japan</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Hubungi Kami</h2>
+                <p>Ada pertanyaan? Tim kami siap membantu Anda</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-5 fade-in">
+                    <div class="contact-info">
+                        <h3>Informasi Kontak</h3>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h5>Lokasi</h5>
+                                <p>Dieng Plateau, Wonosobo, Jawa Tengah, Indonesia</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h5>Telepon</h5>
+                                <p>+62 812-3456-7890</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h5>Email</h5>
+                                <p>info@skyfest.id</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h5>Jam Operasional</h5>
+                                <p>Senin - Minggu: 05.00 - 20.00 WIB</p>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <a href="https://www.instagram.com/shivaa.all"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.tiktok.com/@whopwhopshi"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7 fade-in">
+                    <div class="contact-form">
+                        <h3 class="mb-4">Kirim Pesan</h3>
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Nama Lengkap</label>
+                                    <input type="text" class="form-control" placeholder="Masukkan nama Anda" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control" placeholder="email@example.com" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Paket yang Diminati</label>
+                                <select class="form-control">
+                                    <option value="">Pilih paket...</option>
+                                    <option value="ground">Ground Experience</option>
+                                    <option value="sky">Sky Adventure</option>
+                                    <option value="vip">VIP Experience</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Pesan</label>
+                                <textarea class="form-control" rows="4" placeholder="Tulis pesan Anda..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-gold w-100">
+                                <i class="fas fa-paper-plane me-2"></i>Kirim Pesan
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+                    <span class="footer-brand">SkyFest</span>
+                    <p>
+                        Festival balon udara internasional terbesar di Indonesia. 
+                        Menghadirkan pengalaman terbang yang aman, indah, dan tak terlupakan 
+                        di ketinggian dengan pemandangan spektakuler.
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5>Tautan</h5>
+                    <ul class="footer-links">
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                        <li><a href="#schedule">Jadwal</a></li>
+                        <li><a href="#gallery">Galeri</a></li>
+                        <li><a href="#pricing">Tiket</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5>Bantuan</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                        <li><a href="#">Syarat & Ketentuan</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5>Newsletter</h5>
+                    <p>Berlangganan untuk mendapatkan update terbaru tentang festival</p>
+                    <form class="mt-3">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Email Anda" style="border-radius: 12px 0 0 12px;">
+                            <button class="btn btn-gold" type="submit" style="border-radius: 0 12px 12px 0;">
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="mb-0"> SkyFest Festival Balon Udara. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            
+            // Back to top button
+            const backToTop = document.getElementById('backToTop');
+            if (window.scrollY > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Back to top click
+        document.getElementById('backToTop').addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Fade in animation on scroll
+        const fadeElements = document.querySelectorAll('.fade-in');
+        const fadeObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        fadeElements.forEach(el => fadeObserver.observe(el));
+
+        // Counter animation
+        const counters = document.querySelectorAll('.counter-number');
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const target = parseInt(entry.target.getAttribute('data-target'));
+                    animateCounter(entry.target, target);
+                    counterObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        counters.forEach(counter => counterObserver.observe(counter));
+
+        function animateCounter(element, target) {
+            let current = 0;
+            const increment = target / 100;
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target.toLocaleString();
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current).toLocaleString();
+                }
+            }, 20);
+        }
+
+        // Contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Create alert
+            const alertDiv = document.createElement('div');
+            alertDiv.className = 'alert alert-success alert-dismissible fade show mt-3';
+            alertDiv.innerHTML = `
+                <strong>Terima kasih!</strong> Pesan Anda telah terkirim. Tim kami akan menghubungi Anda segera.
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            `;
+            
+            this.appendChild(alertDiv);
+            this.reset();
+            
+            setTimeout(() => {
+                alertDiv.remove();
+            }, 5000);
+        });
+
+        // Active nav link on scroll
+        const sections = document.querySelectorAll('section[id]');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Gallery image click (simple lightbox effect)
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('click', function() {
+                const img = this.querySelector('img');
+                const modal = document.createElement('div');
+                modal.style.cssText = `
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background: rgba(0,0,0,0.9);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    z-index: 9999;
+                    cursor: pointer;
+                    opacity: 0;
+                    transition: opacity 0.3s;
+                `;
+                modal.innerHTML = `<img src="${img.src}" style="max-width: 90%; max-height: 90%; border-radius: 10px; object-fit: contain;">`;
+                document.body.appendChild(modal);
+                
+                requestAnimationFrame(() => {
+                    modal.style.opacity = '1';
+                });
+                
+                modal.addEventListener('click', () => {
+                    modal.style.opacity = '0';
+                    setTimeout(() => modal.remove(), 300);
+                });
+            });
+        });
+    </script>
+</body>
+</html>'''
